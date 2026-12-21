@@ -1392,3 +1392,18 @@ msgstr "无线网络内部隔离必须为布尔值"
 
 msgid "No free radio slot for this SSID"
 msgstr "目标频段已使用此 SSID 或没有空闲槽位"
+
+msgid "Wireless controller"
+msgstr "无线控制器"
+
+msgid "Wireless clients"
+msgstr "无线客户端"
+
+msgid "Online APs"
+msgstr "在线 AP"
+
+msgid "Offline APs"
+msgstr "离线 AP"
+
+msgid "Controller unavailable"
+msgstr "控制器不可用"

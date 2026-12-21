@@ -1,0 +1,35 @@
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_TAG =~ /^v/'
+    - if: '$CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS && $CI_PIPELINE_SOURCE == "push"'
+      when: never
+    - if: '$CI_COMMIT_BRANCH'
+
+stages: [build, release]
+
+build:
+  stage: build
+  image: node:22-bookworm
+  interruptible: true
+  timeout: 15m
+  before_script:
+    - apt-get update -qq
+    - apt-get install -y --no-install-recommends gcc libc6-dev gettext python3 python3-cryptography git ca-certificates
+  script:
+    - sh ci/build.sh
+    - (cd artifacts && sha256sum -c SHA256SUMS)
+  artifacts:
+    name: "luci-i18n-tpac-zh-cn-openwrt-24.10-$CI_COMMIT_REF_SLUG"
+    paths: [artifacts/]
+    expire_in: 30 days
+
+release:
+  stage: release
+  image: python:3.12-slim
+  needs: [build]
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^v/'
+  script:
+    - (cd artifacts && sha256sum -c SHA256SUMS)
+    - python3 ci/gitlab_release.py

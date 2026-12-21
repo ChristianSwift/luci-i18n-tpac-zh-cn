@@ -1,5 +1,7 @@
 # luci-i18n-tpac-zh-cn
 
+[![GitHub Actions](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/actions/workflows/ci.yml/badge.svg)](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/actions/workflows/ci.yml) · [下载测试版](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/releases)
+
 [TPAC](https://github.com/ChristianSwift/luci-app-tpac) 的独立简体中文语言包。适配 OpenWrt 24.10.8，支持无线高级设置、企业认证、限速、自动绑定所有 AP、双频合一、分频编辑和按 DHCP 客户端标签下发控制器发现参数，支持按 SSID 和 AP 前面板网口绑定 VLAN，覆盖概览、无线配置、接入点、客户端和设置。保留 TPAC、AP、IP、ISAPI、MAC、SSID 等缩写。
 
 ## 构建
@@ -15,7 +17,7 @@ python3 build.py
 先安装 luci-app-tpac 和 luci-i18n-base-zh-cn。将生成的 IPK 上传到路由器的 /tmp 后执行
 
 ```sh
-opkg install /tmp/luci-i18n-tpac-zh-cn_0.1.0-14_all.ipk
+opkg install /tmp/luci-i18n-tpac-zh-cn_0.1.0-15_all.ipk
 rm -f /tmp/luci-indexcache*
 /etc/init.d/uhttpd reload
 ```
@@ -29,3 +31,7 @@ rm -f /tmp/luci-indexcache*
 ## 许可证
 
 GPL-3.0-only，见 [LICENSE](LICENSE)。
+
+## 自动构建与发布
+
+运行 `sh ci/build.sh` 使用仓库内固定版本的 LuCI 编译工具源码，依赖 Python 3、C 编译器和 gettext。输出在 `artifacts/`。GitHub Actions 与 GitLab CI 在分支推送和合并请求中调用同一脚本。推送版本标签（例如 `v0.1.0-beta.1`）后发布 IPK 和 SHA256SUMS。带连字符的标签为预发布版本。
