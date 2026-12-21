@@ -17,7 +17,7 @@ python3 build.py
 先安装 luci-app-tpac 和 luci-i18n-base-zh-cn。将生成的 IPK 上传到路由器的 /tmp 后执行
 
 ```sh
-opkg install /tmp/luci-i18n-tpac-zh-cn_0.1.0-17_all.ipk
+opkg install /tmp/luci-i18n-tpac-zh-cn_0.1.0-18_all.ipk
 rm -f /tmp/luci-indexcache*
 /etc/init.d/uhttpd reload
 ```
