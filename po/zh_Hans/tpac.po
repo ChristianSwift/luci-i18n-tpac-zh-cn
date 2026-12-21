@@ -1407,3 +1407,27 @@ msgstr "离线 AP"
 
 msgid "Controller unavailable"
 msgstr "控制器不可用"
+
+msgid "2.4 GHz clients"
+msgstr "2.4 GHz 客户端"
+
+msgid "5 GHz clients"
+msgstr "5 GHz 客户端"
+
+msgid "Enabled profiles"
+msgstr "已启用配置"
+
+msgid "APs with confirmed Wi-Fi"
+msgstr "已确认无线配置的 AP"
+
+msgid "AP settings rejected or timed out"
+msgstr "AP 拒绝了配置或确认超时"
+
+msgid "Applying AP settings"
+msgstr "正在下发 AP 配置"
+
+msgid "Check offline access points"
+msgstr "有 AP 离线，请检查连接"
+
+msgid "Some clients have no reported band"
+msgstr "部分客户端未上报频段，仅计入总数"

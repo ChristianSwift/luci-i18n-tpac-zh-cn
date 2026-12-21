@@ -69,4 +69,3 @@ uint32_t sfh_hash(const char *data, size_t len, uint32_t init)
 
 	return hash;
 }
-
