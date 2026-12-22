@@ -4,6 +4,8 @@
 
 [TPAC](https://github.com/ChristianSwift/luci-app-tpac) 的独立简体中文语言包。适配 OpenWrt 24.10.8，支持无线高级设置、企业认证、限速、自动绑定所有 AP、双频合一、分频编辑和按 DHCP 客户端标签下发控制器发现参数，支持按 SSID 和 AP 前面板网口绑定 VLAN，覆盖概览、无线配置、接入点、客户端和设置。保留 TPAC、AP、IP、ISAPI、MAC、SSID 等缩写。
 
+0.2.0-1 同步客户端识别、历史、AP 能力档案和设备分布界面。识别引擎由独立的 `tpac-device-identification` 软件包提供。
+
 ## 构建
 
 需要 Python 3 和 LuCI 的 po2lmo。可将 OpenWrt SDK 的 staging_dir/host/bin 添加到 PATH，或通过 PO2LMO 指定工具路径。
