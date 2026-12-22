@@ -2355,3 +2355,12 @@ msgstr "当前信道 %s"
 
 msgid "Check radio reports"
 msgstr "请检查射频回报"
+
+msgid "For 802.11a/n choose a width below 80 MHz."
+msgstr "802.11a/n 模式需要选择低于 80 MHz 的带宽。"
+
+msgid "For 802.11b/g choose 20 MHz."
+msgstr "802.11b/g 模式需要选择 20 MHz 带宽。"
+
+msgid "Keep at least one radio enabled."
+msgstr "请至少保留一个开启的频段。"
