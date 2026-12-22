@@ -16,10 +16,11 @@ python3 build.py
 
 ## 安装
 
-先安装 luci-app-tpac 和 luci-i18n-base-zh-cn。将生成的 IPK 上传到路由器的 /tmp 后执行
+先安装对应版本的 `luci-app-tpac` 和 `luci-i18n-base-zh-cn`。语言包可单独安装，识别扩展为可选项。将本语言包仓库生成的 IPK 和 `SHA256SUMS` 放到路由器的 `/tmp` 目录后执行以下命令。
 
 ```sh
-opkg install /tmp/luci-i18n-tpac-zh-cn_0.1.0-21_all.ipk
+cd /tmp
+sha256sum -c SHA256SUMS && opkg install ./luci-i18n-tpac-zh-cn_0.2.0-1_all.ipk
 rm -f /tmp/luci-indexcache*
 /etc/init.d/uhttpd reload
 ```
