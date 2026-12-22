@@ -2313,3 +2313,6 @@ msgstr "射频配置"
 
 msgid "Radio recovery failed"
 msgstr "射频恢复失败"
+
+msgid "AP readback"
+msgstr "AP 实际回报"
