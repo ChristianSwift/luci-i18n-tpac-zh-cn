@@ -37,9 +37,15 @@ for asset in sorted(Path('artifacts').iterdir()):
         continue
     path = f'/packages/generic/{name}/{tag[1:]}/{asset.name}'
     upload(path, 'PUT', asset.read_bytes(), 'application/octet-stream')
+    check = Request(base + path)
+    check.add_unredirected_header('JOB-TOKEN', env['CI_JOB_TOKEN'])
+    with urlopen(check, timeout=60, context=tls) as response:
+        if response.read() != asset.read_bytes():
+            raise SystemExit(f'Upload mismatch: {asset.name}')
+        print('Verified', asset.name)
     links.append(dict(name=asset.name, url=base + path, link_type='package'))
 
-body = dict(name=title, tag_name=tag, description='OpenWrt 24.10 · TPAC 简体中文语言包，包含 Vantage 仪表盘翻译。', assets=dict(links=links))
+body = dict(name=title, tag_name=tag, description='OpenWrt 24.10 · 新增 MAC 私有地址提示和 DHCP 快捷操作翻译。TPAC 简体中文语言包，包含 Vantage 仪表盘翻译。', assets=dict(links=links))
 try:
     upload('/releases', 'POST', json.dumps(body).encode(), 'application/json')
 except HTTPError as error:
