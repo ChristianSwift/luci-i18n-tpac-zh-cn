@@ -2343,3 +2343,15 @@ msgstr "请先检查 SSID 是否隐藏、终端是否支持该信道。若仍无
 
 msgid "Rebuild all listed SSIDs using the applied settings? Clients on this band will disconnect briefly."
 msgstr "按照已应用的配置重建以上全部 SSID？该频段的终端会短暂断线。"
+
+msgid "WLAN reported by AP"
+msgstr "AP 已上报该 WLAN"
+
+msgid "SSID missing from AP report"
+msgstr "AP 回报缺少该 SSID"
+
+msgid "Current channel %s"
+msgstr "当前信道 %s"
+
+msgid "Check radio reports"
+msgstr "请检查射频回报"
