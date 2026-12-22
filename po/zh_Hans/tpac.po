@@ -2316,3 +2316,30 @@ msgstr "射频恢复失败"
 
 msgid "AP readback"
 msgstr "AP 实际回报"
+
+msgid "Rebuilding SSIDs on this radio"
+msgstr "正在重建本频段 SSID"
+
+msgid "Rebuild SSIDs on this radio"
+msgstr "重建本频段 SSID"
+
+msgid "SSIDs rebuilt. Check them with a wireless client."
+msgstr "已重建 SSID，请用无线终端验证。"
+
+msgid "Awaiting new report"
+msgstr "等待新回报"
+
+msgid "SSID replay acknowledged"
+msgstr "AP 已确认重建"
+
+msgid "Restoring SSID on radio"
+msgstr "正在恢复无线网络"
+
+msgid "Missing a wireless network?"
+msgstr "找不到无线网络？"
+
+msgid "Check that the SSID is visible and the client supports this channel. Rebuild only if it is still missing."
+msgstr "请先检查 SSID 是否隐藏、终端是否支持该信道。若仍无法发现网络，可重建本频段的所有 SSID。"
+
+msgid "Rebuild all listed SSIDs using the applied settings? Clients on this band will disconnect briefly."
+msgstr "按照已应用的配置重建以上全部 SSID？该频段的终端会短暂断线。"
