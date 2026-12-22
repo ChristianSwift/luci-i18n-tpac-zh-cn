@@ -2367,3 +2367,6 @@ msgstr "请至少保留一个开启的频段。"
 
 msgid "Just configured. If the SSID is missing, scan again in %s s before rebuilding."
 msgstr "刚完成无线配置。如果暂时搜不到 SSID，建议 %s 秒后复扫，再决定是否重建。"
+
+msgid "Reject applies to new connections. Disconnect applies to connected clients. Test at the edge of coverage before keeping these settings."
+msgstr "弱信号拒绝会阻止新终端接入，弱信号剔除会断开已连接的终端。请在覆盖边缘实测后再保留设置。"
