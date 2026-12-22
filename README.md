@@ -1,10 +1,10 @@
 # luci-i18n-tpac-zh-cn
 
-[![GitHub Actions](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/actions/workflows/ci.yml/badge.svg)](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/actions/workflows/ci.yml) · [下载测试版](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/releases)
+[![GitHub Actions](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/actions/workflows/ci.yml/badge.svg)](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/actions/workflows/ci.yml) · [下载发布版](https://github.com/ChristianSwift/luci-i18n-tpac-zh-cn/releases)
 
 [TPAC](https://github.com/ChristianSwift/luci-app-tpac) 的独立简体中文语言包。适配 OpenWrt 24.10.8，支持无线高级设置、企业认证、限速、自动绑定所有 AP、双频合一、分频编辑和按 DHCP 客户端标签下发控制器发现参数，支持按 SSID 和 AP 前面板网口绑定 VLAN，覆盖概览、无线配置、接入点、客户端和设置。保留 TPAC、AP、IP、ISAPI、MAC、SSID 等缩写。
 
-0.2.1-1 新增私有无线局域网地址提示，包含客户端 DHCP 静态租约操作，更新客户端识别、历史、AP 能力档案和设备分布界面。识别引擎由独立的 `tpac-device-identification` 软件包提供。
+0.2.1-1 新增私有无线局域网地址提示，支持一键固定、更新和取消固定 IP，更新客户端识别、历史、AP 能力档案和设备分布界面。识别引擎由独立的 `tpac-device-identification` 软件包提供。
 
 ## 构建
 
