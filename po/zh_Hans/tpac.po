@@ -2364,3 +2364,6 @@ msgstr "802.11b/g 模式需要选择 20 MHz 带宽。"
 
 msgid "Keep at least one radio enabled."
 msgstr "请至少保留一个开启的频段。"
+
+msgid "Just configured. If the SSID is missing, scan again in %s s before rebuilding."
+msgstr "刚完成无线配置。如果暂时搜不到 SSID，建议 %s 秒后复扫，再决定是否重建。"
