@@ -1962,3 +1962,12 @@ msgstr "无线 VLAN"
 
 msgid "d"
 msgstr "天"
+
+msgid "Database channel"
+msgstr "数据库更新渠道"
+
+msgid "Development (codex/0.2.0)"
+msgstr "开发版（codex/0.2.0）"
+
+msgid "Stable (main)"
+msgstr "稳定版（main）"
