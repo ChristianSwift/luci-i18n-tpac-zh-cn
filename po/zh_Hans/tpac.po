@@ -5085,3 +5085,18 @@ msgstr "协商速率"
 
 msgid "Uplink / downlink throughput"
 msgstr "上行 / 下行吞吐量"
+
+msgid "%d min"
+msgstr "%d 分钟"
+
+msgid "%d h"
+msgstr "%d 小时"
+
+msgid "%d h %d min"
+msgstr "%d 小时 %d 分钟"
+
+msgid "Automatic trials left"
+msgstr "自动调优剩余次数"
+
+msgid "Manual trials also count toward the automatic limit for each band."
+msgstr "各频段独立计数，手动试调也计入自动调优的次数上限。"
