@@ -45,7 +45,7 @@ for asset in sorted(Path('artifacts').iterdir()):
         print('Verified', asset.name)
     links.append(dict(name=asset.name, url=base + path, link_type='package'))
 
-body = dict(name=title, tag_name=tag, description='OpenWrt 24.10 · 新增 MAC 私有地址提示和 DHCP 快捷操作翻译。TPAC 简体中文语言包，包含 Vantage 仪表盘翻译。', assets=dict(links=links))
+body = dict(name=title, tag_name=tag, description='OpenWrt 24.10 · 新增射频管理、弱信号阈值、模式联动和配置回退提示。TPAC 简体中文语言包，包含 Vantage 仪表盘翻译。', assets=dict(links=links))
 try:
     upload('/releases', 'POST', json.dumps(body).encode(), 'application/json')
 except HTTPError as error:

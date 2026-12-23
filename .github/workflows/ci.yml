@@ -53,4 +53,4 @@ jobs:
           flags=()
           if [[ "$TAG" == *-* ]]; then flags+=(--prerelease); fi
           gh release create "$TAG" ./*.ipk ./SHA256SUMS --repo "$GITHUB_REPOSITORY" \
-            --verify-tag --title "luci-i18n-tpac-zh-cn $TAG" --notes "OpenWrt 24.10 · 新增 MAC 私有地址提示和 DHCP 快捷操作翻译。TPAC 简体中文语言包，包含 Vantage 仪表盘翻译。" "${flags[@]}"
+            --verify-tag --title "luci-i18n-tpac-zh-cn $TAG" --notes "OpenWrt 24.10 · 新增射频管理、弱信号阈值、模式联动和配置回退提示。TPAC 简体中文语言包，包含 Vantage 仪表盘翻译。" "${flags[@]}"
