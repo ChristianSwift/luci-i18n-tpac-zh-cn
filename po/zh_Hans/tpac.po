@@ -2610,3 +2610,912 @@ msgstr "无线已暂停"
 
 msgid "Wi-Fi switch failed"
 msgstr "无线切换失败"
+
+msgid "%s affected clients"
+msgstr "影响 %s 台客户端"
+
+msgid "%s bytes"
+msgstr "%s 字节"
+
+msgid "%s of %s slots used"
+msgstr "已用 %s / %s 个槽位"
+
+msgid "%s s ago"
+msgstr "%s 秒前"
+
+msgid "%s s remaining"
+msgstr "剩余 %s 秒"
+
+msgid "%s selected"
+msgstr "已选 %s 台"
+
+msgid "AC coordination"
+msgstr "AC 协调"
+
+msgid "AP capabilities"
+msgstr "AP 能力"
+
+msgid "AP confirmation timed out"
+msgstr "等待 AP 确认超时"
+
+msgid "AP group"
+msgstr "AP 分组"
+
+msgid "AP groups"
+msgstr "AP 分组"
+
+msgid "AP receive signal"
+msgstr "AP 接收信号"
+
+msgid "AP received / sent"
+msgstr "AP 接收 / 发送"
+
+msgid "Access diagnostics"
+msgstr "接入诊断"
+
+msgid "Acknowledge recovery"
+msgstr "确认已恢复"
+
+msgid "Active"
+msgstr "生效中"
+
+msgid "Additional slots"
+msgstr "额外槽位"
+
+msgid "Address appears in both lists"
+msgstr "同一 MAC 不能同时出现在允许和拒绝名单中"
+
+msgid "All SSIDs"
+msgstr "全部 SSID"
+
+msgid "All clients"
+msgstr "全部客户端"
+
+msgid "All permitted values"
+msgstr "全部可用值"
+
+msgid "All primary channels share one block"
+msgstr "所有主信道共用同一频块"
+
+msgid "Allow list"
+msgstr "允许名单"
+
+msgid "Allow narrower channels"
+msgstr "允许降低带宽"
+
+msgid "Allowed channels"
+msgstr "候选信道"
+
+msgid "Allowed power levels"
+msgstr "候选功率"
+
+msgid "An access point may belong to only one group"
+msgstr "每台 AP 只能加入一个分组"
+
+msgid "An earlier end time means the next day. The previous LED setting returns when the window ends."
+msgstr "结束时间早于开始时间时跨至次日，结束后恢复原指示灯设置。"
+
+msgid "Any firmware"
+msgstr "所有固件版本"
+
+msgid "Applying"
+msgstr "应用中"
+
+msgid "Associated clients"
+msgstr "已关联客户端"
+
+msgid "Association started"
+msgstr "本次关联开始时间"
+
+msgid "Attempts in 24 h"
+msgstr "24 小时内尝试次数"
+
+msgid "Automatic (AC)"
+msgstr "自动（AC 协调）"
+
+msgid "Automatic or ungrouped"
+msgstr "按规则匹配或不分组"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Bind"
+msgstr "绑定"
+
+msgid "Busy"
+msgstr "忙碌"
+
+msgid "Calculate"
+msgstr "立即计算"
+
+msgid "Cancel task"
+msgstr "取消任务"
+
+msgid "Cancelled by operator"
+msgstr "操作员已取消"
+
+msgid "Cancelling"
+msgstr "取消中"
+
+msgid "Candidate costs"
+msgstr "候选信道代价"
+
+msgid "Change log"
+msgstr "变更记录"
+
+msgid "Change wireless bindings and radio state separately"
+msgstr "请分别修改无线绑定和射频开关"
+
+msgid "Channel utilization"
+msgstr "信道占用率"
+
+msgid "Check"
+msgstr "检查"
+
+msgid "Check connectivity"
+msgstr "待验证网络连接"
+
+msgid "Check recovery"
+msgstr "核对恢复状态"
+
+msgid "Check restoration on the access point"
+msgstr "请在 AP 上核对恢复结果"
+
+msgid "Checking AP reports"
+msgstr "正在核对 AP 回报"
+
+msgid "Checking restoration"
+msgstr "正在核对恢复结果"
+
+msgid "Choose a JSON survey under 64 KiB"
+msgstr "请选择不超过 64 KiB 的 JSON 测量文件"
+
+msgid "Choose a group"
+msgstr "请选择分组"
+
+msgid "Choose model"
+msgstr "选择型号"
+
+msgid "Client changed band"
+msgstr "客户端已切换频段"
+
+msgid "Client changed wireless network"
+msgstr "客户端已切换无线网络"
+
+msgid "Client has changed access point or session"
+msgstr "客户端已切换 AP 或重新关联"
+
+msgid "Client probe"
+msgstr "终端探测"
+
+msgid "Clients on this AP: %s"
+msgstr "此 AP 当前有 %s 台客户端"
+
+msgid "Configuration changed, preview again"
+msgstr "配置已变化，请重新预览"
+
+msgid "Configured width"
+msgstr "配置带宽"
+
+msgid "Confirm client, DHCP, gateway and VLAN checks first"
+msgstr "请先核对终端关联、DHCP、网关和 VLAN"
+
+msgid "Confirm connectivity"
+msgstr "确认网络正常"
+
+msgid "Confirm trial"
+msgstr "待确认试用"
+
+msgid "Confirmed"
+msgstr "已确认"
+
+msgid "Conflict"
+msgstr "冲突"
+
+msgid "Conflicting model templates"
+msgstr "有多个匹配的型号模板"
+
+msgid "Connection transitions"
+msgstr "连接变化"
+
+msgid "Continue"
+msgstr "继续"
+
+msgid "Continue with remaining APs"
+msgstr "继续处理其余 AP"
+
+msgid "Controller restarted, verify AP state"
+msgstr "控制器已重启，请核对 AP 实际状态"
+
+msgid "Cooling down"
+msgstr "冷却中"
+
+msgid "Copy to model template"
+msgstr "复制为型号模板"
+
+msgid "Coverage samples"
+msgstr "覆盖测点"
+
+msgid "Current"
+msgstr "当前值"
+
+msgid "Current LED state is unknown"
+msgstr "当前指示灯状态未知"
+
+msgid "Current channel"
+msgstr "当前信道"
+
+msgid "Daily limit reached"
+msgstr "已达每日上限"
+
+msgid "Deny list"
+msgstr "拒绝名单"
+
+msgid "Detach %s members and delete this group?"
+msgstr "解除 %s 台成员的分组关系并删除此组？"
+
+msgid "Do not group automatically"
+msgstr "不自动分组"
+
+msgid "Download"
+msgstr "下载"
+
+msgid "Duplicate MAC address"
+msgstr "MAC 地址重复"
+
+msgid "Duplicate group or template name"
+msgstr "分组或模板名称重复"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Edit group"
+msgstr "编辑分组"
+
+msgid "Effective settings"
+msgstr "生效值与来源"
+
+msgid "Empty allow list"
+msgstr "允许名单不能为空"
+
+msgid "Enable schedule"
+msgstr "启用计划"
+
+msgid "Encoding"
+msgstr "编码"
+
+msgid "End"
+msgstr "结束"
+
+msgid "Enter numbers separated by commas"
+msgstr "请输入数字并用逗号分隔"
+
+msgid "Every %s min"
+msgstr "每 %s 分钟"
+
+msgid "Exclude"
+msgstr "排除"
+
+msgid "Expired"
+msgstr "已过期"
+
+msgid "Export clients and events"
+msgstr "导出客户端和事件"
+
+msgid "Failed"
+msgstr "失败"
+
+msgid "Fleet storage needs repair"
+msgstr "分组及任务数据需要修复"
+
+msgid "Fleet task"
+msgstr "批量任务"
+
+msgid "Force disconnect"
+msgstr "强制下线"
+
+msgid "Forced disconnect is not verified for this AP."
+msgstr "此 AP 尚未验证强制下线功能。"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "Freeze suggestions"
+msgstr "冻结建议"
+
+msgid "Fri"
+msgstr "周五"
+
+msgid "Frozen"
+msgstr "已冻结"
+
+msgid "GBK SSID"
+msgstr "GBK 编码 SSID"
+
+msgid "Global defaults"
+msgstr "全局默认值"
+
+msgid "Group"
+msgstr "分组"
+
+msgid "Group bindings"
+msgstr "分组绑定"
+
+msgid "Group members"
+msgstr "分组成员"
+
+msgid "Group settings"
+msgstr "分组设置"
+
+msgid "Have you verified both bands, client association, DHCP, gateway access and the relevant VLANs?"
+msgstr "已核对两个频段、终端关联、DHCP、网关访问和相关 VLAN 均正常？"
+
+msgid "Idempotency key already used"
+msgstr "本次请求标识已使用"
+
+msgid "Import survey"
+msgstr "导入测量"
+
+msgid "Improve edge coverage"
+msgstr "改善边缘覆盖"
+
+msgid "Include original MAC addresses, IPs and SSIDs in this export?"
+msgstr "在此次导出中保留原始 MAC 地址、IP 地址和 SSID？"
+
+msgid "Includes current associations and matching events from the last 500 records."
+msgstr "包含当前关联及最近 500 条记录中符合筛选条件的事件。"
+
+msgid "Includes locally administered MAC addresses"
+msgstr "包含本地管理的 MAC 地址"
+
+msgid "Individual exceptions"
+msgstr "单台例外"
+
+msgid "Individual override"
+msgstr "单台覆盖"
+
+msgid "Individual timer or radio link"
+msgstr "已有单台定时或射频联动"
+
+msgid "Inherit"
+msgstr "继承"
+
+msgid "Insufficient coverage or capacity"
+msgstr "覆盖或容量不足"
+
+msgid "Interrupted"
+msgstr "已中断"
+
+msgid "Invalid client MAC"
+msgstr "客户端 MAC 地址无效"
+
+msgid "Invalid diagnostics request"
+msgstr "诊断请求无效"
+
+msgid "Invalid fleet settings"
+msgstr "分组或任务设置无效"
+
+msgid "Invalid radio measurement"
+msgstr "射频测量数据无效"
+
+msgid "Keep transmit power"
+msgstr "保留当前功率"
+
+msgid "Keepalive settings"
+msgstr "保活设置"
+
+msgid "LED"
+msgstr "指示灯"
+
+msgid "LED is controlled by an existing timer or radio link"
+msgstr "指示灯已由单台定时或射频联动控制"
+
+msgid "LED schedules"
+msgstr "指示灯计划"
+
+msgid "LED schedules overlap"
+msgstr "指示灯计划时段冲突"
+
+msgid "Last activity"
+msgstr "最后活动"
+
+msgid "Last contact"
+msgstr "最近联系"
+
+msgid "Less overlap"
+msgstr "减少频块重叠"
+
+msgid "Link-local"
+msgstr "链路本地"
+
+msgid "Linked change"
+msgstr "联动调整"
+
+msgid "Load"
+msgstr "负载"
+
+msgid "Load balancing"
+msgstr "负载均衡"
+
+msgid "Local"
+msgstr "本地测量"
+
+msgid "Local survey"
+msgstr "本地测量"
+
+msgid "Lower channel utilization"
+msgstr "降低信道占用"
+
+msgid "MAC admission"
+msgstr "MAC 准入"
+
+msgid "Manage %s selected APs"
+msgstr "管理已选的 %s 台 AP"
+
+msgid "Manual settings"
+msgstr "手动设置"
+
+msgid "Manually"
+msgstr "手动"
+
+msgid "Mask device and network identifiers"
+msgstr "隐藏设备和网络标识"
+
+msgid "Match this firmware only"
+msgstr "仅匹配此固件版本"
+
+msgid "Measurement capabilities"
+msgstr "测量能力"
+
+msgid "Measurement window expired"
+msgstr "测量时间窗已过期"
+
+msgid "Measurements"
+msgstr "测量详情"
+
+msgid "Metric"
+msgstr "指标"
+
+msgid "Mobility and load"
+msgstr "漫游与负载"
+
+msgid "Model template"
+msgstr "型号模板"
+
+msgid "Model templates"
+msgstr "型号模板"
+
+msgid "Mon"
+msgstr "周一"
+
+msgid "Move or detach group members first"
+msgstr "请先转移或移出分组成员"
+
+msgid "Move to group"
+msgstr "移至分组"
+
+msgid "Narrower channels reduce peak throughput"
+msgstr "降低带宽将影响峰值吞吐量"
+
+msgid "Neighbor APs"
+msgstr "邻居 AP"
+
+msgid "Neighbor scan missing"
+msgstr "缺少邻居扫描结果"
+
+msgid "Neighbor settings changed"
+msgstr "邻居配置已变化"
+
+msgid "Network settings differ"
+msgstr "网络配置不一致"
+
+msgid "New group"
+msgstr "新建分组"
+
+msgid "New schedule"
+msgstr "新建计划"
+
+msgid "New template"
+msgstr "新建模板"
+
+msgid "Newly adopted APs"
+msgstr "新收养 AP 匹配规则"
+
+msgid "Next change"
+msgstr "下次切换"
+
+msgid "No AP report"
+msgstr "未收到 AP 回报"
+
+msgid "No applicable changes"
+msgstr "没有可执行的变更"
+
+msgid "No group members"
+msgstr "暂无成员"
+
+msgid "No independent client probes"
+msgstr "缺少独立终端探测"
+
+msgid "No matching access points"
+msgstr "没有匹配的接入点"
+
+msgid "No matching coverage measurements"
+msgstr "缺少匹配的覆盖测量"
+
+msgid "No permitted candidates"
+msgstr "没有可用的候选值"
+
+msgid "No recent survey"
+msgstr "暂无有效测量"
+
+msgid "No scheduled calculations yet"
+msgstr "暂无定时计算结果"
+
+msgid "No schedules"
+msgstr "暂无计划"
+
+msgid "No significant improvement"
+msgstr "暂未发现明显改善"
+
+msgid "No supported radios"
+msgstr "暂无可调优的射频"
+
+msgid "No tasks yet"
+msgstr "暂无任务"
+
+msgid "No verified autonomous actions on this firmware"
+msgstr "此固件尚无通过验证的无人值守操作"
+
+msgid "Noise floor"
+msgstr "噪声底"
+
+msgid "Not all channels were measured in this window"
+msgstr "同一时间窗内的信道测量不完整"
+
+msgid "Not authorized"
+msgstr "未授权"
+
+msgid "Not verified for this AP and firmware"
+msgstr "当前型号和固件尚未验证"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Offline management"
+msgstr "离线自管理"
+
+msgid "On"
+msgstr "开启"
+
+msgid "One AP and band per file. Include the measurement time, window and sample count. Surveys expire after five minutes."
+msgstr "每个文件对应一台 AP 的一个频段，需提供测量时间、时间窗和样本数。测量有效期为 5 分钟。"
+
+msgid "One MAC per line"
+msgstr "每行一个 MAC 地址"
+
+msgid "Optimization paused"
+msgstr "调优已暂停"
+
+msgid "Original setting"
+msgstr "原始设置"
+
+msgid "Outside the maintenance window"
+msgstr "当前不在维护时段"
+
+msgid "Parser"
+msgstr "解析"
+
+msgid "Partially completed"
+msgstr "部分完成"
+
+msgid "Pause calculations"
+msgstr "暂停计算"
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "Pilot AP"
+msgstr "试点 AP"
+
+msgid "Policy"
+msgstr "策略"
+
+msgid "Preview expired, calculate again"
+msgstr "预览已过期，请重新计算"
+
+msgid "Preview move"
+msgstr "预览移组"
+
+msgid "Preview rollback"
+msgstr "预览回退"
+
+msgid "Preview selected"
+msgstr "预览所选 AP"
+
+msgid "Preview valid until %s"
+msgstr "预览有效期至 %s"
+
+msgid "RADIUS accounting"
+msgstr "RADIUS 计费"
+
+msgid "Radio optimization"
+msgstr "自动调优"
+
+msgid "Radio trial rolled back"
+msgstr "射频试用已回退"
+
+msgid "Radio unavailable for a trial"
+msgstr "当前射频无法试用"
+
+msgid "Ready"
+msgstr "可执行"
+
+msgid "Recalculate"
+msgstr "重新计算"
+
+msgid "Recommendations"
+msgstr "调优建议"
+
+msgid "Reconnected"
+msgstr "已重新连接"
+
+msgid "Recovering"
+msgstr "恢复中"
+
+msgid "Recovery failed"
+msgstr "恢复失败"
+
+msgid "Reduce overlap"
+msgstr "减少过度覆盖"
+
+msgid "Remove fleet bindings before deleting this profile"
+msgstr "请先解除分组及模板中的无线绑定"
+
+msgid "Remove linked schedules"
+msgstr "删除关联计划"
+
+msgid "Remove linked schedules first"
+msgstr "请先删除关联计划"
+
+msgid "Remove this schedule?"
+msgstr "删除此计划？"
+
+msgid "Reported power"
+msgstr "回报功率"
+
+msgid "Restore inheritance"
+msgstr "全部恢复继承"
+
+msgid "Restore original manual values"
+msgstr "恢复原手动值"
+
+msgid "Restoring configuration tag"
+msgstr "正在恢复配置标记"
+
+msgid "Resume calculations"
+msgstr "恢复计算"
+
+msgid "Retries"
+msgstr "重试率"
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Review membership"
+msgstr "待确认分组"
+
+msgid "Review pilot AP"
+msgstr "待核对试点 AP"
+
+msgid "Rollback"
+msgstr "回退"
+
+msgid "Rolled back"
+msgstr "已回退"
+
+msgid "Rolling back"
+msgstr "回退中"
+
+msgid "SSID and admission"
+msgstr "SSID 与准入"
+
+msgid "SSID cannot be encoded on this system"
+msgstr "当前系统无法用所选编码表示此 SSID"
+
+msgid "SSID exceeds 32 encoded bytes"
+msgstr "SSID 编码后长度必须为 1 至 32 字节"
+
+msgid "Sat"
+msgstr "周六"
+
+msgid "Save settings"
+msgstr "保存设置"
+
+msgid "Save settings before optimization"
+msgstr "请先保存设置再计算调优建议"
+
+msgid "Save this schedule? It can change the LED during the current time window."
+msgstr "保存此计划？如果当前在生效时段内，指示灯可能立即切换。"
+
+msgid "Save without applying"
+msgstr "仅保存，不下发"
+
+msgid "Saving on AP"
+msgstr "AP 保存中"
+
+msgid "Scan duration"
+msgstr "扫描时长"
+
+msgid "Schedule name"
+msgstr "计划名称"
+
+msgid "Scheduled"
+msgstr "已安排"
+
+msgid "Scheduled LED off"
+msgstr "指示灯已按计划关闭"
+
+msgid "Scheduled LED on"
+msgstr "指示灯已按计划开启"
+
+msgid "Scheduled calculations only make recommendations. Changes require an AP trial and confirmation."
+msgstr "定时计算仅生成建议。修改配置需逐台试用并确认。"
+
+msgid "Scheduled recommendations"
+msgstr "定时计算记录"
+
+msgid "Schedules paused until the controller clock is synchronized."
+msgstr "控制器时钟尚未同步，计划已暂停。"
+
+msgid "Search access points"
+msgstr "搜索接入点"
+
+msgid "Search groups, models or APs"
+msgstr "搜索分组、型号或 AP"
+
+msgid "Select %s"
+msgstr "选择 %s"
+
+msgid "Sending"
+msgstr "发送中"
+
+msgid "Sending task"
+msgstr "正在下发任务"
+
+msgid "Sent"
+msgstr "已发送"
+
+msgid "Session diagnostics"
+msgstr "会话诊断"
+
+msgid "Simulate"
+msgstr "模拟"
+
+msgid "Simulation only. No client will be disconnected or steered."
+msgstr "仅模拟，不会断开客户端或引导漫游。"
+
+msgid "Skipped"
+msgstr "已跳过"
+
+msgid "Stale IPv6 neighbors"
+msgstr "待核实的 IPv6 邻居"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Start pilot"
+msgstr "开始试点"
+
+msgid "Stop this task and roll back the active trial?"
+msgstr "停止此任务并回退正在试用的配置？"
+
+msgid "Suggestions frozen"
+msgstr "建议已冻结"
+
+msgid "Sun"
+msgstr "周日"
+
+msgid "Survey expired"
+msgstr "测量已过期"
+
+msgid "Survey file"
+msgstr "测量文件"
+
+msgid "Target"
+msgstr "目标"
+
+msgid "Task completed"
+msgstr "任务已完成"
+
+msgid "Task history"
+msgstr "任务记录"
+
+msgid "Task is not waiting for this action"
+msgstr "当前任务状态不允许此操作"
+
+msgid "Task needs attention"
+msgstr "有任务待处理"
+
+msgid "Task paused"
+msgstr "任务已暂停"
+
+msgid "Task sent to AP"
+msgstr "任务已发送至 AP"
+
+msgid "Task storage failed"
+msgstr "无法保存任务状态"
+
+msgid "Tasks"
+msgstr "任务"
+
+msgid "Three comparable windows required"
+msgstr "需要连续 3 个可比较的时间窗"
+
+msgid "Thu"
+msgstr "周四"
+
+msgid "Too many fleet entries"
+msgstr "分组或任务条目超过上限"
+
+msgid "Try now"
+msgstr "立即试用"
+
+msgid "Tue"
+msgstr "周二"
+
+msgid "Unattended changes"
+msgstr "无人值守调优"
+
+msgid "Ungrouped"
+msgstr "未分组"
+
+msgid "Unknown fleet action"
+msgstr "未知批量操作"
+
+msgid "Unknown group or access point"
+msgstr "分组或接入点不存在"
+
+msgid "Unknown or protected wireless profile"
+msgstr "无线配置不存在或受保护"
+
+msgid "Unknown secondary channel"
+msgstr "辅信道未知"
+
+msgid "Unknown task"
+msgstr "任务不存在"
+
+msgid "Unknown transition"
+msgstr "连接变化未知"
+
+msgid "Uplink / downlink rate"
+msgstr "上行 / 下行协商速率"
+
+msgid "Upload"
+msgstr "上传"
+
+msgid "Utilization %s · overlap %s · change %s · capacity %s"
+msgstr "占用 %s · 重叠 %s · 切换 %s · 带宽代价 %s"
+
+msgid "Validation points must be independent"
+msgstr "校准点和验证点不能重复"
+
+msgid "Waiting for clock synchronization"
+msgstr "等待时钟同步"
+
+msgid "Weak client uplink"
+msgstr "终端上行信号偏弱"
+
+msgid "Weak signal removal"
+msgstr "弱信号剔除"
+
+msgid "Wed"
+msgstr "周三"
+
+msgid "Wireless bindings"
+msgstr "无线绑定"
+
+msgid "Wireless clients may disconnect. On older APs, LAN 1 may briefly revert to the default VLAN after reconnecting."
+msgstr "无线客户端可能断线。旧款 AP 重连后，LAN 1 可能短暂回到默认 VLAN。"
+
+msgid "Yes"
+msgstr "是"
