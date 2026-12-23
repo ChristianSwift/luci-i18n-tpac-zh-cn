@@ -3642,3 +3642,1059 @@ msgstr "只在本地模拟，不会向服务器发送请求。"
 
 msgid "Recent back-and-forth roaming"
 msgstr "近期有来回漫游"
+
+msgid "Wireless planning"
+msgstr "无线规划"
+
+msgid "Surveys only"
+msgstr "仅使用实测数据"
+
+msgid "Predicted from the floor plan"
+msgstr "户型图预测"
+
+msgid "External channel use unknown"
+msgstr "外部信道占用未知"
+
+msgid "Client uplink not measured"
+msgstr "未测量客户端上行信号"
+
+msgid "Prediction differs by at least 10 dB. Using the survey"
+msgstr "预测与实测相差至少 10 dB，采用实测值"
+
+msgid "Wireless plan changed. Reload it before continuing"
+msgstr "规划版本已变更，请重新加载"
+
+msgid "Invalid wireless plan"
+msgstr "无线规划数据无效"
+
+msgid "Unknown wireless plan"
+msgstr "找不到指定的无线规划"
+
+msgid "AP settings changed. Refresh the wireless plan"
+msgstr "AP 设置已变更，请更新无线规划"
+
+msgid "Wireless planning extension is unavailable"
+msgstr "无线规划扩展不可用"
+
+msgid "Wireless plan too large. Send only the matrix"
+msgstr "规划数据过大，请仅同步预测矩阵"
+
+msgid "Finish the active task before editing wireless plans"
+msgstr "请等待当前任务完成后再更改无线规划"
+
+msgid "Another wireless plan is scheduled"
+msgstr "已有其他无线规划参与定时计算"
+
+msgid "Wireless plan storage is full"
+msgstr "无线规划存储空间已满"
+
+msgid "Plan wireless coverage and synchronize projects"
+msgstr "规划无线覆盖并同步工程"
+
+msgid "Wireless planning project"
+msgstr "无线规划工程"
+
+msgid "AC recommendations"
+msgstr "AC 调优建议"
+
+msgid "AP heights and receiver height are limited by the floor height."
+msgstr "计算时，AP 和接收端的高度以层高为上限。"
+
+msgid "AP inventory"
+msgstr "AP 清单"
+
+msgid "APs"
+msgstr "设备"
+
+msgid "Accept selected"
+msgstr "接受所选"
+
+msgid "Accept visible"
+msgstr "接受可见墙段"
+
+msgid "Action"
+msgstr "操作"
+
+msgid "Actual length (m)"
+msgstr "实际长度（米）"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Add as virtual APs"
+msgstr "添加为虚拟 AP"
+
+msgid "Add floor"
+msgstr "添加楼层"
+
+msgid "Additional AP budget"
+msgstr "最多新增 AP 数"
+
+msgid "Align floors"
+msgstr "对齐楼层"
+
+msgid "Aligned"
+msgstr "已对齐"
+
+msgid "All floors"
+msgstr "全部楼层"
+
+msgid "All imported APs are virtual until you bind them."
+msgstr "导入的 AP 均为虚拟设备，可手动绑定实机。"
+
+msgid "An AP binding is no longer available"
+msgstr "已绑定的 AP 不可用"
+
+msgid "An AP can only be placed once"
+msgstr "每台 AP 只能放置一次"
+
+msgid "Analysis"
+msgstr "分析"
+
+msgid "Anchor distance"
+msgstr "锚点间距"
+
+msgid "Antenna file exceeds 2 MiB"
+msgstr "天线方向图文件超过 2 MiB"
+
+msgid "Antenna pattern"
+msgstr "天线方向图"
+
+msgid "Apply corrections"
+msgstr "应用校正"
+
+msgid "Apply locally"
+msgstr "应用到本地工程"
+
+msgid "Archive expanded beyond its declared size"
+msgstr "解压后的数据超出声明大小"
+
+msgid "Area"
+msgstr "区域"
+
+msgid "Asbestos"
+msgstr "石棉"
+
+msgid "Aspect ratio differs. The replacement may be stretched."
+msgstr "新图比例不同，替换后可能拉伸。"
+
+msgid "Automatic placement"
+msgstr "自动布点"
+
+msgid "Azimuth"
+msgstr "朝向"
+
+msgid "Background images, virtual APs and receiver IDs stay local. No AP settings are changed."
+msgstr "底图、虚拟 AP 和终端编号保留在本机。同步不会更改 AP 设置。"
+
+msgid "Balcony"
+msgstr "阳台"
+
+msgid "Bedroom"
+msgstr "主卧"
+
+msgid "Below target"
+msgstr "未达标"
+
+msgid "Binding"
+msgstr "设备绑定"
+
+msgid "Blind spots"
+msgstr "盲区"
+
+msgid "Box select walls"
+msgstr "框选墙段"
+
+msgid "Brick"
+msgstr "砖墙"
+
+msgid "Browser storage is full"
+msgstr "浏览器存储空间已满"
+
+msgid "By default only the prediction matrix, AP identities and calibration summary are shared."
+msgstr "默认仅同步预测矩阵、AP 标识和校准摘要。"
+
+msgid "Calculation timed out. Reduce the drawing size"
+msgstr "计算超时，请缩小图纸范围"
+
+msgid "Calibrate"
+msgstr "校准"
+
+msgid "Calibrate scale"
+msgstr "校准比例尺"
+
+msgid "Calibrate the drawing first"
+msgstr "请先校准比例尺"
+
+msgid "Calibrating rescales every object on this floor."
+msgstr "校准会按比例调整本层所有对象的位置。"
+
+msgid "Calibration preview"
+msgstr "校准预览"
+
+msgid "Cannot start the planning worker"
+msgstr "无法启动后台计算"
+
+msgid "Ceiling"
+msgstr "吸顶"
+
+msgid "Channel conflict"
+msgstr "同频冲突"
+
+msgid "Check floor order and alignment"
+msgstr "请核对楼层顺序和锚点"
+
+msgid "Check missing channel or power values"
+msgstr "请补充缺失的信道或功率"
+
+msgid "Check the AP mounting type"
+msgstr "请核对 AP 的安装方式"
+
+msgid "Check the scale before predicting coverage"
+msgstr "预测覆盖前请核对比例尺"
+
+msgid "Check wall alignment"
+msgstr "检查墙线对齐"
+
+msgid "Choose two opposite corners"
+msgstr "请选择两个对角点"
+
+msgid "Clear drafts"
+msgstr "清除草稿"
+
+msgid "Combined images exceed 64 megapixels"
+msgstr "底图合计超过 6400 万像素"
+
+msgid "Compare"
+msgstr "对比"
+
+msgid "Compare a virtual change"
+msgstr "模拟射频调整"
+
+msgid "Concrete"
+msgstr "钢筋混凝土"
+
+msgid "Confirm"
+msgstr "确认"
+
+msgid "Controller APs"
+msgstr "控制器 AP"
+
+msgid "Controller copies"
+msgstr "控制器副本"
+
+msgid "Controller copy removed"
+msgstr "已移除控制器副本"
+
+msgid "Correction off"
+msgstr "关闭修正"
+
+msgid "Corridor"
+msgstr "走廊"
+
+msgid "Coverage by area"
+msgstr "各区域达标率"
+
+msgid "Current coverage"
+msgstr "当前覆盖"
+
+msgid "Current floor"
+msgstr "当前楼层"
+
+msgid "Current plan"
+msgstr "当前方案"
+
+msgid "Custom loss"
+msgstr "自定义损耗"
+
+msgid "Darkness threshold"
+msgstr "灰度阈值"
+
+msgid "Depth (m)"
+msgstr "进深（米）"
+
+msgid "Detect line segments"
+msgstr "识别墙段"
+
+msgid "Diffraction"
+msgstr "绕射改善"
+
+msgid "Dining room"
+msgstr "餐厨"
+
+msgid "Discard unsaved changes?"
+msgstr "放弃未保存的更改？"
+
+msgid "Display floor (dBm)"
+msgstr "显示下限（dBm）"
+
+msgid "Display settings"
+msgstr "显示设置"
+
+msgid "Door or window"
+msgstr "门窗开口"
+
+msgid "Downlink"
+msgstr "下行"
+
+msgid "Draft"
+msgstr "草稿"
+
+msgid "Draft segments"
+msgstr "候选墙段"
+
+msgid "Drag to move the drawing"
+msgstr "拖动平移图纸"
+
+msgid "Draw area"
+msgstr "绘制区域"
+
+msgid "Draw walls"
+msgstr "绘制墙体"
+
+msgid "Drawing"
+msgstr "图纸"
+
+msgid "Drawing exceeds 20 MiB"
+msgstr "图纸超过 20 MiB"
+
+msgid "Drawing only"
+msgstr "仅图纸"
+
+msgid "Drawing revision"
+msgstr "图纸版本"
+
+msgid "Duplicate frequency"
+msgstr "频点重复"
+
+msgid "Duplicate or invalid project ID"
+msgstr "工程中的标识重复或无效"
+
+msgid "Empty project"
+msgstr "空工程"
+
+msgid "Enclosed"
+msgstr "封闭"
+
+msgid "End comparison"
+msgstr "结束对比"
+
+msgid "Environment"
+msgstr "室内环境"
+
+msgid "Estimate only"
+msgstr "仅估算"
+
+msgid "Estimated patterns and wall materials require on-site verification."
+msgstr "天线方向图估算与墙体材质需现场核对。"
+
+msgid "Example"
+msgstr "示例"
+
+msgid "Existing"
+msgstr "现有"
+
+msgid "Existing objects keep their coordinates. Check the scale again."
+msgstr "现有对象保留原坐标，请重新核对比例尺。"
+
+msgid "Expected 1 to 64 antenna tables"
+msgstr "请提供 1 至 64 张方向表"
+
+msgid "Expected PNG or JPEG up to 20 MiB"
+msgstr "请选择不超过 20 MiB 的 PNG 或 JPEG 图片"
+
+msgid "Fewer APs"
+msgstr "减少设备"
+
+msgid "Field calibration"
+msgstr "现场校准"
+
+msgid "Find positions"
+msgstr "推荐布点"
+
+msgid "Finish the current calculation first"
+msgstr "请等待当前计算完成"
+
+msgid "Fit drawing"
+msgstr "适配画布"
+
+msgid "Floor"
+msgstr "楼层"
+
+msgid "Floor height (m)"
+msgstr "层高（米）"
+
+msgid "Floor name"
+msgstr "楼层名称"
+
+msgid "Floor settings"
+msgstr "楼层设置"
+
+msgid "Floors"
+msgstr "楼层"
+
+msgid "Generic estimate"
+msgstr "通用估算"
+
+msgid "Geometry opened as an unbound copy"
+msgstr "已打开未绑定设备的图纸副本"
+
+msgid "Guest room"
+msgstr "次卧"
+
+msgid "Height (m)"
+msgstr "高度（米）"
+
+msgid "Held-out points"
+msgstr "独立验证点"
+
+msgid "History"
+msgstr "记录"
+
+msgid "Horizontal pattern"
+msgstr "水平方向图"
+
+msgid "Ignore area"
+msgstr "忽略区"
+
+msgid "Image exceeds 16 megapixels"
+msgstr "图片超过 1600 万像素"
+
+msgid "Image exceeds 20 MiB"
+msgstr "图片超过 20 MiB"
+
+msgid "Import PDF"
+msgstr "导入 PDF"
+
+msgid "Import a drawing first"
+msgstr "请先导入底图"
+
+msgid "Import as a new project"
+msgstr "导入为新工程"
+
+msgid "Import pattern"
+msgstr "导入方向图"
+
+msgid "Imported pattern"
+msgstr "已导入方向图"
+
+msgid "Include background images"
+msgstr "包含底图"
+
+msgid "Include geometry and AP positions"
+msgstr "包含几何数据和 AP 坐标"
+
+msgid "Include names and measurement labels"
+msgstr "包含名称和测点标识"
+
+msgid "Invalid AP budget"
+msgstr "AP 数量超出范围"
+
+msgid "Invalid PDF"
+msgstr "PDF 文件无效"
+
+msgid "Invalid file or unsupported format"
+msgstr "文件无效或格式不受支持"
+
+msgid "Invalid floor plan"
+msgstr "户型图数据无效"
+
+msgid "Invalid frequency, angle range or gain matrix"
+msgstr "频点、角度范围或增益矩阵无效"
+
+msgid "Invalid image proportions"
+msgstr "图纸宽高比无效"
+
+msgid "Invalid or unsupported planning archive"
+msgstr "规划工程损坏或格式不受支持"
+
+msgid "Largest error"
+msgstr "误差最大区域"
+
+msgid "Light lines on a dark background"
+msgstr "深色底图上的浅色线条"
+
+msgid "Light partition"
+msgstr "轻质隔墙"
+
+msgid "Light slab"
+msgstr "轻质楼板"
+
+msgid "Line color"
+msgstr "线条颜色"
+
+msgid "Living room"
+msgstr "客厅"
+
+msgid "Local copy removed"
+msgstr "已移除本地副本"
+
+msgid "Local planning only. Controller integration needs TPAC 0.4."
+msgstr "当前仅支持本地规划，控制器联动需要 TPAC 0.4。"
+
+msgid "Local projects"
+msgstr "本地工程"
+
+msgid "Local simulation only. No AP settings are changed."
+msgstr "仅在本机模拟，不会更改 AP 设置。"
+
+msgid "Local storage needs a signed-in LuCI user"
+msgstr "请登录 LuCI 后使用本地存储"
+
+msgid "Managed AP"
+msgstr "已纳管 AP"
+
+msgid "Managed AP identities are always removed."
+msgstr "始终移除实机 AP 标识。"
+
+msgid "Map"
+msgstr "地图"
+
+msgid "Map layer"
+msgstr "图层"
+
+msgid "Mark a room or a priority area first."
+msgstr "请先标记房间或重点覆盖区。"
+
+msgid "Mark a wired, powered location"
+msgstr "标记能布线和供电的位置"
+
+msgid "Mark area"
+msgstr "标记区域"
+
+msgid "Match a legend color to a material"
+msgstr "按图例颜色匹配材质"
+
+msgid "Match receivers"
+msgstr "终端校正"
+
+msgid "Material"
+msgstr "材质"
+
+msgid "Materials"
+msgstr "种材质"
+
+msgid "Maximize coverage"
+msgstr "优先覆盖"
+
+msgid "Measured by the AP (uplink)"
+msgstr "AP 接收的上行信号"
+
+msgid "Measurement"
+msgstr "测点"
+
+msgid "Measurement error"
+msgstr "实测偏差"
+
+msgid "Meets target"
+msgstr "覆盖达标率"
+
+msgid "Metal"
+msgstr "金属"
+
+msgid "Metric grid"
+msgstr "米制网格"
+
+msgid "Min. confidence"
+msgstr "最低置信度"
+
+msgid "Min. line length (%)"
+msgstr "最短线段占比（%）"
+
+msgid "Missing background image"
+msgstr "缺少底图"
+
+msgid "Missing page reference"
+msgstr "缺少引用的图纸"
+
+msgid "Missing wall attenuation"
+msgstr "缺少墙体衰减参数"
+
+msgid "Mounting"
+msgstr "安装方式"
+
+msgid "New"
+msgstr "新建"
+
+msgid "New project"
+msgstr "新建工程"
+
+msgid "No AP placement"
+msgstr "禁布区"
+
+msgid "No active transmitter on this band"
+msgstr "该频段没有启用的 AP"
+
+msgid "No calibrated coverage area"
+msgstr "没有已校准的覆盖区域"
+
+msgid "No further improvement"
+msgstr "没有更好的布点"
+
+msgid "No long lines detected. Try a different threshold."
+msgstr "未识别到长线段，请调整阈值。"
+
+msgid "No matching samples"
+msgstr "没有可匹配的样本"
+
+msgid "No saved projects in this browser"
+msgstr "此浏览器中还没有保存的工程"
+
+msgid "No synchronized projects"
+msgstr "暂无已同步的工程"
+
+msgid "No unplaced managed APs"
+msgstr "没有待放置的实机 AP"
+
+msgid "Objects outside the drawing"
+msgstr "部分对象超出图纸范围"
+
+msgid "Offline report"
+msgstr "离线报告"
+
+msgid "Offset (dB)"
+msgstr "偏移量（dB）"
+
+msgid "On this floor"
+msgstr "本层 AP"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open geometry"
+msgstr "打开几何副本"
+
+msgid "Open project"
+msgstr "打开工程"
+
+msgid "Open space"
+msgstr "开放"
+
+msgid "Open the offline report and print to PDF."
+msgstr "打开离线报告后可打印为 PDF。"
+
+msgid "Opening"
+msgstr "无门开口"
+
+msgid "Opening width (m)"
+msgstr "开口宽度（米）"
+
+msgid "Order from bottom"
+msgstr "楼层顺序（从低到高）"
+
+msgid "Orthogonal"
+msgstr "正交"
+
+msgid "Other areas"
+msgstr "其他区域"
+
+msgid "Outdoor scenes are not supported"
+msgstr "暂不支持室外场景"
+
+msgid "Overlap"
+msgstr "重叠覆盖"
+
+msgid "PDF exceeds 50 pages"
+msgstr "PDF 超过 50 页"
+
+msgid "Page"
+msgstr "页码"
+
+msgid "Pan"
+msgstr "平移"
+
+msgid "Path exponent"
+msgstr "路径损耗指数"
+
+msgid "Permission denied"
+msgstr "权限不足"
+
+msgid "Place AP"
+msgstr "放置 AP"
+
+msgid "Place between 1 and 32 managed APs"
+msgstr "请放置 1 至 32 台已纳管的 AP"
+
+msgid "Portable project"
+msgstr "可移植工程"
+
+msgid "Positions"
+msgstr "个点位"
+
+msgid "Positions excluded"
+msgstr "已排除的点位"
+
+msgid "Power (dBm)"
+msgstr "功率（dBm）"
+
+msgid "Prediction only. External activity and client association are not measured."
+msgstr "仅显示预测结果，未测量外部信道占用或客户端实际关联。"
+
+msgid "Priority area"
+msgstr "重点覆盖区"
+
+msgid "Processing locally"
+msgstr "正在本机处理"
+
+msgid "Project"
+msgstr "工程"
+
+msgid "Project exceeds 20 MiB"
+msgstr "工程超过 20 MiB"
+
+msgid "Project file"
+msgstr "工程文件"
+
+msgid "Project name"
+msgstr "工程名称"
+
+msgid "Project no longer exists"
+msgstr "工程已不存在"
+
+msgid "Proposed"
+msgstr "拟新增"
+
+msgid "Proposed coverage"
+msgstr "建议方案覆盖"
+
+msgid "Receiver ID"
+msgstr "终端编号"
+
+msgid "Receiver correction (dB)"
+msgstr "终端修正（dB）"
+
+msgid "Receiver height (m)"
+msgstr "接收高度（米）"
+
+msgid "Record at least three unobstructed downlink points"
+msgstr "请至少记录三个无遮挡的下行测点"
+
+msgid "Record measurement"
+msgstr "记录测点"
+
+msgid "Record readings from two receivers first"
+msgstr "请先记录两台终端的读数"
+
+msgid "Redo"
+msgstr "重做"
+
+msgid "Redraw custom coverage regions"
+msgstr "请重新绘制自定义覆盖区"
+
+msgid "Reference correction"
+msgstr "参考电平修正"
+
+msgid "Reference receiver"
+msgstr "参考终端"
+
+msgid "Refresh APs"
+msgstr "更新 AP 数据"
+
+msgid "Reinforced slab"
+msgstr "钢筋混凝土楼板"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Remove controller copy"
+msgstr "删除控制器副本"
+
+msgid "Remove floor"
+msgstr "移除楼层"
+
+msgid "Remove from drawing"
+msgstr "移出图纸"
+
+msgid "Remove local copy"
+msgstr "移除本地副本"
+
+msgid "Removing a controller copy never deletes a managed AP."
+msgstr "删除控制器副本不会删除已纳管的 AP。"
+
+msgid "Replace drawing"
+msgstr "替换底图"
+
+msgid "Report scope"
+msgstr "报告范围"
+
+msgid "Reserve for validation"
+msgstr "留作独立验证"
+
+msgid "Reset model"
+msgstr "重置模型"
+
+msgid "Review data"
+msgstr "查看同步内容"
+
+msgid "Review in radio optimization"
+msgstr "前往射频调优核对"
+
+msgid "Review the new draft before accepting it. Existing walls are kept."
+msgstr "请核对候选墙段后再接受。已确认的墙体将保留。"
+
+msgid "Room"
+msgstr "房间"
+
+msgid "Sample apartment"
+msgstr "示例住宅"
+
+msgid "Samples"
+msgstr "测点"
+
+msgid "Save a copy"
+msgstr "另存副本"
+
+msgid "Save a copy to keep this draft without overwriting the controller."
+msgstr "可另存副本保留当前草稿，避免覆盖控制器上的版本。"
+
+msgid "Save as a separate project"
+msgstr "另存为独立工程"
+
+msgid "Save on this device"
+msgstr "保存到本机"
+
+msgid "Saved locally"
+msgstr "已保存到本机"
+
+msgid "Saved on this device"
+msgstr "本机已保存"
+
+msgid "Saved projects on this device will be kept."
+msgstr "保留本机已保存的工程。"
+
+msgid "Scale and measure"
+msgstr "比例尺和测距"
+
+msgid "Scale deviation"
+msgstr "比例偏差"
+
+msgid "Scheduled use will stop. AP settings and local projects are kept."
+msgstr "定时计算将停用此工程。保留 AP 设置和本地工程。"
+
+msgid "Security glass"
+msgstr "防弹玻璃"
+
+msgid "Select a point on a wall"
+msgstr "请选择墙体上的一点"
+
+msgid "Select an AP or point to inspect its signal"
+msgstr "选择 AP 或指向图纸查看信号"
+
+msgid "Select an AP, then tap its location on the drawing."
+msgstr "先选择一台 AP，再点选图纸上的位置。"
+
+msgid "Select at most 64 available positions"
+msgstr "最多标记 64 个可布位置"
+
+msgid "Select both ends of a known distance"
+msgstr "请选择已知距离的两个端点"
+
+msgid "Select endpoints. Finish with Esc or tap the last point."
+msgstr "连续选择端点，按 Esc 或再次点选最后一个端点结束。"
+
+msgid "Select or move"
+msgstr "选择或移动"
+
+msgid "Semi-open"
+msgstr "半开放"
+
+msgid "Set a known distance before predicting coverage"
+msgstr "请先用一段已知距离校准图纸"
+
+msgid "Set two common points in the same order on each floor"
+msgstr "请在各层按相同顺序标记两个公共锚点"
+
+msgid "Shared frequency block"
+msgstr "频块重叠"
+
+msgid "Shared name"
+msgstr "同步名称"
+
+msgid "Signal (dBm)"
+msgstr "信号（dBm）"
+
+msgid "Signal strength"
+msgstr "信号强度"
+
+msgid "Similar mounting estimate"
+msgstr "同类安装方式估算"
+
+msgid "Simulation"
+msgstr "模拟方案"
+
+msgid "Slab below this floor"
+msgstr "本层下方楼板"
+
+msgid "Slab loss"
+msgstr "楼板损耗"
+
+msgid "Slab opening"
+msgstr "楼板开口"
+
+msgid "Snap"
+msgstr "端点吸附"
+
+msgid "Source"
+msgstr "来源"
+
+msgid "Split in half"
+msgstr "从中点分割"
+
+msgid "Standard slab"
+msgstr "普通楼板"
+
+msgid "Stronger than predicted"
+msgstr "强于预测"
+
+msgid "Strongest AP"
+msgstr "最强 AP"
+
+msgid "Study"
+msgstr "书房"
+
+msgid "Sync"
+msgstr "同步"
+
+msgid "Sync a plan with managed APs to compare supported radio changes."
+msgstr "同步包含实机 AP 的规划后，可对比支持的射频调整。"
+
+msgid "Sync and calculate"
+msgstr "同步并计算"
+
+msgid "Sync the current project first"
+msgstr "请先同步当前工程"
+
+msgid "Sync to controller"
+msgstr "同步到控制器"
+
+msgid "Synchronized"
+msgstr "已同步"
+
+msgid "Tap a measurement location"
+msgstr "请选择测量位置"
+
+msgid "Tap the drawing to place a virtual AP"
+msgstr "点选图纸放置虚拟 AP"
+
+msgid "Target (dBm)"
+msgstr "覆盖目标（dBm）"
+
+msgid "The controller rechecks permissions and measurements before a trial."
+msgstr "试用前控制器会重新核对权限和测量数据。"
+
+msgid "The project has changed. Try again"
+msgstr "工程已变更，请重试"
+
+msgid "This browser does not support wall tracing"
+msgstr "此浏览器不支持自动描墙"
+
+msgid "This browser will store your drawing and measurements. No controller data is changed."
+msgstr "图纸和测量记录保存在当前浏览器中，控制器数据保持不变。"
+
+msgid "This deletes the saved drawing from this browser only."
+msgstr "仅删除当前浏览器中的图纸副本。"
+
+msgid "This version only contains a prediction matrix"
+msgstr "此版本仅包含预测矩阵"
+
+msgid "Tinted glass"
+msgstr "有色厚玻璃"
+
+msgid "Too many objects on this floor"
+msgstr "本层对象数量超限"
+
+msgid "Trace walls"
+msgstr "自动描墙"
+
+msgid "Training points only"
+msgstr "仅训练点"
+
+msgid "Type"
+msgstr "类型"
+
+msgid "Unaligned"
+msgstr "未对齐"
+
+msgid "Unaligned floors excluded"
+msgstr "已排除未对齐的楼层"
+
+msgid "Uncertain loss. Select a material or enter measured values."
+msgstr "损耗范围不确定，请选择材质或填写实测值。"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Unknown material"
+msgstr "未知材质"
+
+msgid "Unscaled"
+msgstr "未校准"
+
+msgid "Unsupported antenna workbook"
+msgstr "无法读取该方向表"
+
+msgid "Unsupported project version"
+msgstr "不支持此工程版本"
+
+msgid "Untitled project"
+msgstr "未命名工程"
+
+msgid "Up to 20 MiB. Leave blank to draw on a metric grid."
+msgstr "上限 20 MiB。留空可直接在米制网格上绘制。"
+
+msgid "Uplink"
+msgstr "上行"
+
+msgid "Use for scheduled recommendations"
+msgstr "用于定时生成调优建议"
+
+msgid "Use the same transmitter within 25 cm and five minutes."
+msgstr "请选择同一发射源、相距不超过 25 厘米且间隔不超过 5 分钟的读数。"
+
+msgid "Validation"
+msgstr "验证点"
+
+msgid "Validation error increased"
+msgstr "验证误差增大"
+
+msgid "Virtual AP"
+msgstr "虚拟 AP"
+
+msgid "Wall mount"
+msgstr "墙面安装"
+
+msgid "Wall-edge diffraction"
+msgstr "墙端绕射"
+
+msgid "Walls"
+msgstr "墙段"
+
+msgid "Weaker than predicted"
+msgstr "弱于预测"
+
+msgid "Width (m)"
+msgstr "宽度（米）"
+
+msgid "Window"
+msgstr "玻璃窗"
+
+msgid "Wired position"
+msgstr "可布线位置"
+
+msgid "Wooden door"
+msgstr "木门"
+
+msgid "X (m)"
+msgstr "X（米）"
+
+msgid "Y (m)"
+msgstr "Y（米）"
+
+msgid "Z (m)"
+msgstr "高度（米）"
+
+msgid "Zoom in"
+msgstr "放大"
+
+msgid "Zoom out"
+msgstr "缩小"
