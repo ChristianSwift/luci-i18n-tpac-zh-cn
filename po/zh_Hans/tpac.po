@@ -4698,3 +4698,48 @@ msgstr "放大"
 
 msgid "Zoom out"
 msgstr "缩小"
+
+msgid "Add a virtual AP on this band first"
+msgstr "请先在该频段添加虚拟 AP"
+
+msgid "Apply to drawing"
+msgstr "应用到图纸"
+
+msgid "Candidate power levels (dBm)"
+msgstr "候选功率（dBm）"
+
+msgid "Candidate channels"
+msgstr "候选信道"
+
+msgid "Current values remain candidates. Channel width is fixed."
+msgstr "保留当前信道和功率作为候选，带宽不变。"
+
+msgid "Detect diagonal walls"
+msgstr "识别斜墙"
+
+msgid "Only virtual APs can change. Check local channel rules and AP capabilities before deployment."
+msgstr "仅调整虚拟 AP。部署前请核对地区限制和设备支持的信道。"
+
+msgid "Optimize virtual APs"
+msgstr "优化虚拟 AP"
+
+msgid "Prediction matrix only"
+msgstr "仅预测矩阵"
+
+msgid "Select at most 64 active APs"
+msgstr "最多选择 64 台已启用的 AP"
+
+msgid "Virtual AP plan"
+msgstr "虚拟 AP 方案"
+
+msgid "Wireless plan storage needs repair"
+msgstr "无线规划存储需要修复"
+
+msgid "Choose values"
+msgstr "指定候选值"
+
+msgid "Select at least one value"
+msgstr "请至少选择一项"
+
+msgid "Unavailable"
+msgstr "不可用"
