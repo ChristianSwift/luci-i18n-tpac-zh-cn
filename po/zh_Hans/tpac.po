@@ -3519,3 +3519,126 @@ msgstr "无线客户端可能断线。旧款 AP 重连后，LAN 1 可能短暂�
 
 msgid "Yes"
 msgstr "是"
+
+msgid "Bind wireless profiles on first adoption"
+msgstr "首次收养时绑定无线配置"
+
+msgid "Cooldown"
+msgstr "剩余冷却时间"
+
+msgid "Maintenance window"
+msgstr "维护时段"
+
+msgid "Matching windows"
+msgstr "连续有效测量"
+
+msgid "Observation only. This window does not allow unattended changes."
+msgstr "该时段仅用于评估，仍需手动确认变更。"
+
+msgid "Recalculate after the first trial"
+msgstr "首轮试用后重新计算"
+
+msgid "Review adoption"
+msgstr "收养预览"
+
+msgid "Review remaining settings in AP groups after adoption."
+msgstr "其余设置请在收养后前往「AP 分组」预览。"
+
+msgid "Set a maintenance window"
+msgstr "指定维护时段"
+
+msgid "Settings pending review"
+msgstr "待核对设置"
+
+msgid "Testing LED"
+msgstr "正在试用指示灯"
+
+msgid "The LED will return to its previous state after 30 seconds."
+msgstr "指示灯会在 30 秒后恢复到试用前的状态。"
+
+msgid "AP received / sent during interval"
+msgstr "采样期间 AP 收到 / 发出"
+
+msgid "Calculate correction"
+msgstr "计算校正值"
+
+msgid "Calibration points: %s"
+msgstr "校准点 %s 个"
+
+msgid "Candidate score: %s"
+msgstr "候选评分 %s"
+
+msgid "Choose a JSON file under 60 KB"
+msgstr "请选择小于 60 KB 的 JSON 文件"
+
+msgid "Correction"
+msgstr "校正值"
+
+msgid "Expected a JSON array"
+msgstr "请使用 JSON 数组"
+
+msgid "External station monitor"
+msgstr "外部终端监测"
+
+msgid "Interim update"
+msgstr "周期更新"
+
+msgid "Median error"
+msgstr "误差中位数"
+
+msgid "No independent validation"
+msgstr "缺少独立验证点"
+
+msgid "No paired readings"
+msgstr "没有可配对的测量值"
+
+msgid "Optional client probes (JSON)"
+msgstr "终端探测记录（JSON，可选）"
+
+msgid "P90 error"
+msgstr "P90 误差"
+
+msgid "Port"
+msgstr "端口"
+
+msgid "Readings (JSON)"
+msgstr "测量记录（JSON）"
+
+msgid "Receiver calibration"
+msgstr "接收终端校准"
+
+msgid "Sampling interval"
+msgstr "采样间隔"
+
+msgid "Send times if no response"
+msgstr "未响应时的发送时刻"
+
+msgid "Server address"
+msgstr "服务器地址"
+
+msgid "Simulate accounting"
+msgstr "模拟计费"
+
+msgid "Start accounting"
+msgstr "开始计费"
+
+msgid "Stop accounting"
+msgstr "结束计费"
+
+msgid "Timeout (s)"
+msgstr "超时（秒）"
+
+msgid "Update interval (s)"
+msgstr "更新间隔（秒）"
+
+msgid "Validation points: %s"
+msgstr "验证点 %s 个"
+
+msgid "Pair readings at the same point, band and BSSID within 30 seconds. Reserve separate validation points."
+msgstr "按同一位置、频段和 BSSID 配对 30 秒内的读数，另留独立测点验证。"
+
+msgid "Local simulation. No requests are sent to the server."
+msgstr "只在本地模拟，不会向服务器发送请求。"
+
+msgid "Recent back-and-forth roaming"
+msgstr "近期有来回漫游"
