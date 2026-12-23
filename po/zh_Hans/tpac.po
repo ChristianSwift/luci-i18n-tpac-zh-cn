@@ -3239,7 +3239,7 @@ msgid "RADIUS accounting"
 msgstr "RADIUS 计费"
 
 msgid "Radio optimization"
-msgstr "自动调优"
+msgstr "无线调优"
 
 msgid "Radio trial rolled back"
 msgstr "射频试用已回退"
@@ -4758,3 +4758,33 @@ msgstr "AP 还上报了 %s 个待核实的连接，暂未计入在线设备。"
 
 msgid "Latest client signal at AP"
 msgstr "AP 最近收到的客户端信号"
+
+msgid "Automatic optimization"
+msgstr "自动调优"
+
+msgid "Start optimization"
+msgstr "一键调优"
+
+msgid "Automatically select channel and power for idle radios"
+msgstr "自动为闲置频段选择信道和发射功率"
+
+msgid "Analyzing wireless conditions…"
+msgstr "正在分析无线环境…"
+
+msgid "Applying and verifying changes…"
+msgstr "正在下发并验证配置…"
+
+msgid "Optimization stopped. Check tasks for details."
+msgstr "调优已停止，请查看任务详情"
+
+msgid "Optimized radios: %d"
+msgstr "已调优 %d 个射频"
+
+msgid "Insufficient measurements. Settings unchanged."
+msgstr "测量数据不足，已保留当前设置"
+
+msgid "No eligible changes. Settings unchanged."
+msgstr "暂无可应用的调整，已保留当前设置"
+
+msgid "Open floor plan"
+msgstr "打开户型图"
