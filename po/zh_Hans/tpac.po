@@ -4743,3 +4743,18 @@ msgstr "请至少选择一项"
 
 msgid "Unavailable"
 msgstr "不可用"
+
+msgid "Controller settings only"
+msgstr "仅修改控制器设置"
+
+msgid "AP client count pending verification"
+msgstr "AP 上报的客户端数待核实"
+
+msgid "%s unverified"
+msgstr "%s 台待核实"
+
+msgid "AP reports include %s additional connections pending verification."
+msgstr "AP 还上报了 %s 个待核实的连接，暂未计入在线设备。"
+
+msgid "Latest client signal at AP"
+msgstr "AP 最近收到的客户端信号"
