@@ -5154,3 +5154,150 @@ msgstr "等待 AP 互测回报"
 
 msgid "The AP selects channels locally. AC power settings stay unchanged."
 msgstr "AP 自主选频，AC 保持当前功率。"
+
+msgid "AP assignments"
+msgstr "AP 分配"
+
+msgid "AP automatic channel selection requires 0.4."
+msgstr "AP 自动选频需要 0.4 或更高版本。"
+
+msgid "AP connection settings"
+msgstr "AP 连接设置"
+
+msgid "Accepted"
+msgstr "已受理"
+
+msgid "Apply group LED after the first WLAN confirmation"
+msgstr "首次确认无线配置后应用分组指示灯设置"
+
+msgid "Back up /etc/config/tpac and /etc/tpac/ together. Restore the matching snapshot when rolling back to 0.3."
+msgstr "请一起备份 /etc/config/tpac 和 /etc/tpac/。回退到 0.3 时，请恢复对应版本的备份。"
+
+msgid "Comparable channels"
+msgstr "可比较的信道"
+
+msgid "Configured SSID bytes"
+msgstr "配置的 SSID 字节"
+
+msgid "Continue task"
+msgstr "继续任务"
+
+msgid "Controller"
+msgstr "控制器"
+
+msgid "Delete floor plan"
+msgstr "删除户型图"
+
+msgid "Event interval"
+msgstr "事件间隔"
+
+msgid "Finish active trials, recovery and LED schedules before switching versions."
+msgstr "切换版本前，请先结束试用，核实恢复结果，并等待指示灯计划结束。"
+
+msgid "First LED setting"
+msgstr "首次应用指示灯设置"
+
+msgid "First adoption"
+msgstr "首次收养"
+
+msgid "Floor plan"
+msgstr "户型图"
+
+msgid "GBK network names require 0.4."
+msgstr "GBK 网络名称需要 0.4 或更高版本。"
+
+msgid "Higher priority rule"
+msgstr "已被更高优先级的规则覆盖"
+
+msgid "Keep the saved list when disabled"
+msgstr "停用时保留已保存的名单"
+
+msgid "LED after WLAN confirmation"
+msgstr "无线配置确认后的指示灯"
+
+msgid "Last 10 minutes"
+msgstr "最近 10 分钟"
+
+msgid "Last applied"
+msgstr "上次应用成功"
+
+msgid "MAC access rules and saved lists require 0.4."
+msgstr "MAC 准入规则和已保存的名单需要 0.4 或更高版本。"
+
+msgid "Measured interruption"
+msgstr "实测中断时长"
+
+msgid "Missing channels"
+msgstr "缺测信道"
+
+msgid "No incompatible WLAN or radio fields detected"
+msgstr "未发现不兼容的无线网络或射频字段"
+
+msgid "No loss observed"
+msgstr "未观测到丢包"
+
+msgid "Not measured"
+msgstr "未测量"
+
+msgid "Not run yet"
+msgstr "尚未执行"
+
+msgid "Radio changes require a separate trial."
+msgstr "射频变更需单独试用并确认。"
+
+msgid "Remove access point"
+msgstr "移除接入点"
+
+msgid "Restore LED"
+msgstr "恢复指示灯"
+
+msgid "Resumed"
+msgstr "已恢复"
+
+msgid "Retry task"
+msgstr "重试任务"
+
+msgid "Review settings"
+msgstr "复核设置"
+
+msgid "Round trips"
+msgstr "往返次数"
+
+msgid "Same survey window"
+msgstr "来自同一测量时段"
+
+msgid "Sample interval"
+msgstr "探测间隔"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid "Scheduler"
+msgstr "计划任务"
+
+msgid "Start task"
+msgstr "启动任务"
+
+msgid "Sync floor plan"
+msgstr "同步户型图"
+
+msgid "The AP reports its current channel. Comparing candidates requires one complete survey."
+msgstr "AP 仅回报当前信道。比较候选信道需要同一时段的完整测量。"
+
+msgid "Transitions"
+msgstr "切换次数"
+
+msgid "Upgrade and rollback check"
+msgstr "升级与回退检查"
+
+msgid "WLAN slot 8 is unavailable on 0.3.1."
+msgstr "0.3.1 不支持第 8 个 WLAN 槽位。"
+
+msgid "Waiting for LED report"
+msgstr "等待指示灯回报"
+
+msgid "Wireless profiles"
+msgstr "无线配置"
+
+msgid "Client transition not found for this session"
+msgstr "当前会话中未找到匹配的客户端切换记录"
