@@ -5301,3 +5301,24 @@ msgstr "无线配置"
 
 msgid "Client transition not found for this session"
 msgstr "当前会话中未找到匹配的客户端切换记录"
+
+msgid "Start time"
+msgstr "开始时间"
+
+msgid "End time"
+msgstr "结束时间"
+
+msgid "Active now"
+msgstr "当前生效"
+
+msgid "Client reconnected"
+msgstr "客户端已重新连接"
+
+msgid "Client switched BSSID"
+msgstr "客户端已切换 BSSID"
+
+msgid "Client connection changed"
+msgstr "客户端连接已变化"
+
+msgid "Save with this version before reading these WLAN settings on 0.3."
+msgstr "这些无线配置包含旧版无法读取的默认字段。请先使用当前版本保存，再用 0.3 读取。"
