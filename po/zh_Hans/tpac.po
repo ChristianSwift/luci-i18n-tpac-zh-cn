@@ -5100,3 +5100,57 @@ msgstr "自动调优剩余次数"
 
 msgid "Manual trials also count toward the automatic limit for each band."
 msgstr "各频段独立计数，手动试调也计入自动调优的次数上限。"
+
+msgid "Dual-band verification timed out. Previous radio settings restored."
+msgstr "双频验证超时，已恢复原射频设置。"
+
+msgid "Automatic (AP)"
+msgstr "AP 自动选频"
+
+msgid "The AP manages this channel locally"
+msgstr "该频段由 AP 自动选频"
+
+msgid "The AP selects a channel locally. Applying this setting briefly interrupts this band."
+msgstr "由 AP 自行选频，应用时该频段会短暂中断。"
+
+msgid "The AP selects a channel without a client probe. Set Channel under Access points."
+msgstr "无需终端探针。在「接入点」中将信道设为「AP 自动选频」。"
+
+msgid "AP measurements"
+msgstr "AP 自主测量"
+
+msgid "Coordinated neighbor measurement"
+msgstr "协同邻居测量"
+
+msgid "Advertised by AP"
+msgstr "AP 已声明支持"
+
+msgid "Not advertised by AP"
+msgstr "AP 未声明支持"
+
+msgid "Radio settings"
+msgstr "射频设置"
+
+msgid "AP selected a new channel"
+msgstr "AP 已自动切换信道"
+
+msgid "AC coordination is inactive on this band."
+msgstr "该频段未参与 AC 协调。"
+
+msgid "Coordinated power (TPC)"
+msgstr "协同功率调节（TPC）"
+
+msgid "Skipped. This AP cannot report peer measurements."
+msgstr "当前 AP 不支持互测，已跳过调功率。"
+
+msgid "Estimated power"
+msgstr "功率估算"
+
+msgid "Incomplete AP reports"
+msgstr "AP 回报不完整"
+
+msgid "No AP measurement report"
+msgstr "等待 AP 互测回报"
+
+msgid "The AP selects channels locally. AC power settings stay unchanged."
+msgstr "AP 自主选频，AC 保持当前功率。"
