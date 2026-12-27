@@ -5415,3 +5415,57 @@ msgstr "仅考虑受管 AP，未测量外部干扰。每次调整后请重新测
 
 msgid "Power"
 msgstr "功率"
+
+msgid "Local 802.11k/v"
+msgstr "本地 802.11k/v"
+
+msgid "In firmware · runtime unverified"
+msgstr "固件支持，运行状态待验证"
+
+msgid "Central roaming control"
+msgstr "集中漫游控制"
+
+msgid "Controller channel scan"
+msgstr "AC 指定信道扫描"
+
+msgid "The AP maintains its neighbor list. Local roaming thresholds cannot be set independently by the controller."
+msgstr "AP 自行维护邻居列表，控制器无法单独调整本地漫游阈值。"
+
+msgid "Waiting for current radio and client counts"
+msgstr "等待射频状态和客户端数量更新"
+
+msgid "Manual or frozen"
+msgstr "手动配置或已冻结"
+
+msgid "Secondary channel unknown"
+msgstr "副信道未知，暂不估算"
+
+msgid "No comparable peer on this band"
+msgstr "同组暂无可比较的同频段 AP"
+
+msgid "Keep current settings"
+msgstr "保持当前设置"
+
+msgid "Compatibility tuning"
+msgstr "兼容调优"
+
+msgid "Weakest uplink"
+msgstr "最弱上行信号"
+
+msgid "Comparable APs"
+msgstr "可比较的 AP"
+
+msgid "Floor plan estimate"
+msgstr "户型图估算"
+
+msgid "Estimated from group channels"
+msgstr "按同组信道估算"
+
+msgid "Estimates only. External interference is unknown. No changes are applied here."
+msgstr "此处仅提供估算建议，未计入外部干扰，不会自动下发。"
+
+msgid "No peer measurements advertised. See compatibility tuning."
+msgstr "未声明 AP 互测能力，可查看兼容调优。"
+
+msgid "Clients below this level may disconnect. On some APs this also affects local roaming. Test at the edge of coverage."
+msgstr "信号低于此值的客户端可能断开连接。部分 AP 的本地漫游也受此值影响，请在覆盖边缘测试。"
