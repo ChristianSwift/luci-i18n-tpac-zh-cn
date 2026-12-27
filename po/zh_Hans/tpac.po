@@ -5337,3 +5337,15 @@ msgstr "恢复后"
 
 msgid "Restored"
 msgstr "已恢复"
+
+msgid "Use UTF-8"
+msgstr "改用 UTF-8"
+
+msgid "Shorten the network name to 32 UTF-8 bytes or fewer."
+msgstr "请缩短网络名称，使其在 UTF-8 编码下不超过 32 字节。"
+
+msgid "After applying, reconnect using the same name. GBK-only devices may lose access."
+msgstr "应用后请按原名称重新连接。仅支持 GBK 的设备可能无法接入。"
+
+msgid "Macs may not join by name because GBK and UTF-8 broadcast different bytes."
+msgstr "同一名称在 GBK 和 UTF-8 下的广播字节不同，Mac 可能无法按名称连接。"
