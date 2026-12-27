@@ -5469,3 +5469,9 @@ msgstr "未声明 AP 互测能力，可查看兼容调优。"
 
 msgid "Clients below this level may disconnect. On some APs this also affects local roaming. Test at the edge of coverage."
 msgstr "信号低于此值的客户端可能断开连接。部分 AP 的本地漫游也受此值影响，请在覆盖边缘测试。"
+
+msgid "Try one legacy AP adjustment"
+msgstr "本次仅试用一项旧 AP 兼容建议"
+
+msgid "Idle radios in AC auto mode only. Group channels or floor plan estimates cannot verify Internet access."
+msgstr "仅调整由 AC 自动管理的空闲频段。按同组信道或户型图估算，无法验证终端能否上网。"
