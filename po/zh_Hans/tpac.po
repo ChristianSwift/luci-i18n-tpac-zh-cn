@@ -5349,3 +5349,69 @@ msgstr "应用后请按原名称重新连接。仅支持 GBK 的设备可能无�
 
 msgid "Macs may not join by name because GBK and UTF-8 broadcast different bytes."
 msgstr "同一名称在 GBK 和 UTF-8 下的广播字节不同，Mac 可能无法按名称连接。"
+
+msgid "SSID bytes differ on air"
+msgstr "空口 SSID 字节不同"
+
+msgid "Target network denies this MAC address"
+msgstr "目标网络不允许此 MAC 地址接入"
+
+msgid "Controller default"
+msgstr "控制器默认值"
+
+msgid "5 GHz client threshold"
+msgstr "5 GHz 客户端阈值"
+
+msgid "Client count difference"
+msgstr "客户端数差值"
+
+msgid "Maximum rejections"
+msgstr "最多拒绝次数"
+
+msgid "Prefer 5 GHz"
+msgstr "优先接入 5 GHz"
+
+msgid "Use the same SSID and security on both bands. The client decides where to connect."
+msgstr "两个频段需使用相同的 SSID 和安全配置，最终由客户端选择频段。"
+
+msgid "Controller default: enabled · 20 / 4 / 10. An AP acknowledgement does not confirm a band change."
+msgstr "控制器默认开启，参数为 20 / 4 / 10。AP 确认收到配置后，客户端不一定会切换频段。"
+
+msgid "Invalid band steering settings"
+msgstr "请检查频段导航参数，阈值为 2–40，差值为 1–8，最多拒绝 0–100 次"
+
+msgid "Roaming control"
+msgstr "漫游控制"
+
+msgid "802.11k reports neighbors. 802.11v suggests a transition. 802.11r requires compatible APs and clients."
+msgstr "802.11k 提供邻居信息，802.11v 建议切换接入点。802.11r 快速切换需要 AP 和终端共同支持。"
+
+msgid "Reported neighbor"
+msgstr "终端上报的邻居"
+
+msgid "Would reduce imbalance"
+msgstr "切换后负载更均衡"
+
+msgid "No load benefit"
+msgstr "切换后负载无改善"
+
+msgid "Multicast table unavailable"
+msgstr "无法读取组播转发表"
+
+msgid "IPv4 multicast forwarding"
+msgstr "IPv4 组播转发表"
+
+msgid "No IPv4 multicast entries"
+msgstr "暂无 IPv4 组播转发记录"
+
+msgid "Showing the first 64 entries"
+msgstr "仅显示前 64 条"
+
+msgid "Peer-based suggestion"
+msgstr "同组 AP 调优建议"
+
+msgid "Managed APs only. External interference is unknown. Measure again after one change."
+msgstr "仅考虑受管 AP，未测量外部干扰。每次调整后请重新测量。"
+
+msgid "Power"
+msgstr "功率"
